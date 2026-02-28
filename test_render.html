@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Rendu CSS - Desktop</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <style>
+        .test-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+        }
+        .test-box {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>✅ Test Rendu CSS Unifié</h1>
+        <p>Tous les composants doivent avoir un style cohérent</p>
+        
+        <div class="test-wrapper">
+            <div class="test-box">
+                <h2>Section 1</h2>
+                <p>Texte standard avec couleur secondaire</p>
+                <button class="btn btn-primary">Action Primaire</button>
+            </div>
+            
+            <div class="test-box">
+                <h2>Section 2</h2>
+                <p>Même style, même padding, même ombre</p>
+                <button class="btn btn-ghost">Action Ghost</button>
+            </div>
+            
+            <div class="card">
+                <h2>Carte 1</h2>
+                <p>Style cohérent avec cartes du projet</p>
+                <div class="alert alert-success">✓ Message réussi</div>
+            </div>
+            
+            <div class="card">
+                <h2>Carte 2</h2>
+                <p>Responsive et adaptée à tous les écrans</p>
+                <div class="alert alert-danger">✗ Message erreur</div>
+            </div>
+        </div>
+        
+        <div class="card" style="margin-top: 20px;">
+            <h2>Tableau Cohérent</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Col 1</th>
+                        <th>Col 2</th>
+                        <th>Col 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Données</td>
+                        <td>Cohérentes</td>
+                        <td>Partout</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

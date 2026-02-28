@@ -1,0 +1,57 @@
+# Gitignore - Suivi Scolaire
+
+# Configuration
+.env
+.env.local
+.env.*.local
+
+# MySQL
+*.sql.bak
+*.sql.backup
+
+# Logs
+*.log
+error.log
+access.log
+
+# Cache
+.cache/
+tmp/
+temp/
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Composer
+vendor/
+composer.lock
+
+# Node (si utilisé)
+node_modules/
+npm-debug.log
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Tests
+coverage/
+.phpunit.result.cache
+
+# Temporaires
+*.tmp
+*.temp

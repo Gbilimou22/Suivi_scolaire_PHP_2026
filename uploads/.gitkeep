@@ -1,0 +1,2 @@
+# Ce fichier force Git à créer le dossier uploads
+# Les fichiers uploadés ne sont pas versionés (voir .gitignore)
