@@ -68,10 +68,10 @@ http://localhost/PROJET/SUIVI_SCOLAIRE/
 
 | Rôle | Email | Mot de passe |
 |------|-------|--------------|
-| Admin | admin@suivi.local | Test123! |
-| Enseignant | jean.dupont@suivi.local | Test123! |
-| Parent | sophie.martin@suivi.local | Test123! |
-| Élève | lucas.moreau@suivi.local | Test123! |
+| Admin | admin@scolaire.com | Admin123! |
+| Enseignant | enseignant@scolaire.com | E12345678e |
+| Parent | parent1@gmail.com | P12345678p |
+| Élève | cat@gmail.com | Cat12345678 |
 
 ## 📁 Structure du Projet
 
